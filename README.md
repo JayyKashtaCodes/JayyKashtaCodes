@@ -80,10 +80,3 @@ Located in **New Zealand**, I specialize in software development and enjoy worki
     </a>
   </p>
 </div>
-
-## GitHub Stats
-![GitHub Stats Card](https://ghstats.dev/api/card?username=JayyKashtaCodes&theme=catppuccin&hide_border=true&hide=stars%2Cissues%2Cstreak%2Cweek%2Ccontributions%2Ctrend%2Cgrade%2Cprs)
-
-![Top Languages](https://ghstats.dev/api/langs?username=JayyKashtaCodes&theme=catppuccin&hide_border=true&max_langs=12&layout=donut)
-
-![Contribution Sparkline](https://ghstats.dev/api/sparkline?username=JayyKashtaCodes&theme=catppuccin&days=30&width=500&height=260&hide_border=true)
